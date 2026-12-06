@@ -157,8 +157,17 @@ impl App {
         self.prefs.lang()
     }
 
+    /// Turns an entry on or off; in demo mode only the list changes.
+    fn write_enabled(&self, e: &crate::model::Entry, on: bool) -> Result<bool, String> {
+        if self.snap.demo { Ok(on) } else { scan::set_enabled(e, on) }
+    }
+
+    fn kill(&self, pid: u32) -> Result<(), String> {
+        if self.snap.demo { Ok(()) } else { scan::processes::kill(pid) }
+    }
+
     pub fn rescan(&mut self) {
-        if self.scanning {
+        if self.scanning || self.snap.demo {
             return;
         }
         let (tx, rx) = channel();
@@ -281,7 +290,7 @@ impl App {
     pub fn apply_toggle(&mut self, id: &str, on: bool, tx: &mut Tx) {
         let l = self.lang();
         let Some(e) = self.entry(id).cloned() else { return };
-        match scan::set_enabled(&e, on) {
+        match self.write_enabled(&e, on) {
             Ok(_) => {
                 if let Some(m) = self.entry_mut(id) {
                     m.enabled = on;
@@ -313,7 +322,7 @@ impl App {
             if e.enabled == on || !e.can_toggle() || (!on && (e.microsoft || e.source == Source::Service)) {
                 continue;
             }
-            match scan::set_enabled(&e, on) {
+            match self.write_enabled(&e, on) {
                 Ok(_) => {
                     if let Some(m) = self.entry_mut(&id) {
                         m.enabled = on;
@@ -337,14 +346,14 @@ impl App {
         let l = self.lang();
         let Some(e) = self.entry(id).cloned() else { return };
         let result = if let crate::model::Toggle::Service { name, .. } = &e.toggle {
-            scan::services::stop(name)
+            if self.snap.demo { Ok(()) } else { scan::services::stop(name) }
         } else {
             let target = e.path.to_lowercase();
             let pids: Vec<u32> = self.snap.procs.iter().filter(|p| !target.is_empty() && p.path.to_lowercase() == target).map(|p| p.pid).collect();
             if pids.is_empty() {
                 Err(l.t("çalışan bir süreci yok", "it has no running process").to_owned())
             } else {
-                pids.iter().map(|&p| scan::processes::kill(p)).find(|r| r.is_err()).unwrap_or(Ok(()))
+                pids.iter().map(|&p| self.kill(p)).find(|r| r.is_err()).unwrap_or(Ok(()))
             }
         };
         match result {
@@ -361,7 +370,7 @@ impl App {
     pub fn end_process(&mut self, pid: u32, tx: &mut Tx) {
         let l = self.lang();
         let name = self.proc(pid).map(|p| p.name.clone()).unwrap_or_default();
-        match scan::processes::kill(pid) {
+        match self.kill(pid) {
             Ok(()) => {
                 self.snap.procs.retain(|p| p.pid != pid);
                 self.proc_selected = None;

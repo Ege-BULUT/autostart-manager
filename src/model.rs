@@ -167,4 +167,6 @@ pub struct Snapshot {
     pub procs: Vec<Proc>,
     pub elevated: bool,
     pub errors: Vec<String>,
+    /// Made-up data (`--scene demo-*`): switches and End task change only what is shown.
+    pub demo: bool,
 }

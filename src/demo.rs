@@ -119,5 +119,5 @@ pub fn snapshot() -> Snapshot {
         proc(11020, "chrome.exe", "explorer.exe", USER, "Google LLC", &format!("{pf}\\Google\\Chrome\\Application\\chrome.exe"), 40, &[], &[]),
         proc(12100, "OBS64.exe", "explorer.exe", USER, "OBS Project", &format!("{pf}\\obs-studio\\bin\\64bit\\obs64.exe"), 90, &[], &[]),
     ];
-    Snapshot { entries, procs, elevated: true, errors: Vec::new() }
+    Snapshot { entries, procs, elevated: true, errors: Vec::new(), demo: true }
 }

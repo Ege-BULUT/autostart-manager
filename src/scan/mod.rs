@@ -87,7 +87,7 @@ pub fn scan_all() -> Snapshot {
             e.running = running.contains(&e.path.to_lowercase());
         }
     }
-    Snapshot { entries, procs, elevated: win::is_elevated(), errors }
+    Snapshot { entries, procs, elevated: win::is_elevated(), errors, demo: false }
 }
 
 /// Switches an entry's autostart. Returns the new state on success.

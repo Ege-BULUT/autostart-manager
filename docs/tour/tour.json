@@ -1,0 +1,12 @@
+[
+  {"t": 1.0, "type": "click", "key": "chip-hidden"},
+  {"t": 2.0, "type": "move", "x": 300, "y": 290},
+  {"t": 2.4, "type": "click", "x": 300, "y": 290},
+  {"t": 4.6, "type": "click", "key": "d-toggle"},
+  {"t": 7.0, "type": "click", "key": "details-close"},
+  {"t": 7.8, "type": "click", "key": "chip-all"},
+  {"t": 9.0, "type": "click", "key": "nav-processes"},
+  {"t": 10.2, "type": "move", "x": 300, "y": 286},
+  {"t": 10.6, "type": "click", "x": 300, "y": 286},
+  {"t": 14.0, "type": "mark", "name": "end"}
+]
