@@ -1,0 +1,32 @@
+name: Release
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup show
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo build --release --locked
+      - name: Inno Setup
+        run: choco install innosetup --no-progress -y
+      - name: Installer
+        shell: pwsh
+        run: |
+          $version = "${{ github.ref_name }}".TrimStart("v")
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" "/DAppVersion=$version" installer\AutoStartManager.iss
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          Copy-Item target\release\AutoStartManager.exe dist\AutoStartManager-portable.exe
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          notes=$(awk -v v="${GITHUB_REF_NAME#v}" '$0 ~ "^## "v {f=1; next} /^## / {f=0} f' CHANGELOG.md)
+          gh release create "$GITHUB_REF_NAME" dist/AutoStartManager-Setup.exe dist/AutoStartManager-portable.exe \
+            --repo "$GITHUB_REPOSITORY" --title "AutoStart Manager ${GITHUB_REF_NAME#v}" --notes "${notes:-See CHANGELOG.md}"
