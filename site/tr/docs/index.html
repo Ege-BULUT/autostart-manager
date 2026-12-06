@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belgeler: kurulum, listeyi okumak, öğeleri kapatıp açmak · AutoStart Manager</title>
+<meta name="description" content="AutoStart Manager'ı kurmak, başlangıç listesini ve etiketlerini okumak, her kaynak için bir öğeyi kapatmanın ne yaptığı, nasıl geri alınacağı ve sık sorulan sorular.">
+<link rel="canonical" href="https://kabutogames.vercel.app/tools/autostart-manager/tr/docs/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KabutoGames">
+<meta property="og:url" content="https://kabutogames.vercel.app/tools/autostart-manager/tr/docs/">
+<meta property="og:title" content="Belgeler: kurulum, listeyi okumak, öğeleri kapatıp açmak · AutoStart Manager">
+<meta property="og:description" content="AutoStart Manager'ı kurmak, başlangıç listesini ve etiketlerini okumak, her kaynak için bir öğeyi kapatmanın ne yaptığı, nasıl geri alınacağı ve sık sorulan sorular.">
+<meta property="og:image" content="https://kabutogames.vercel.app/tools/autostart-manager/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AutoStart Manager by KabutoGames">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Belgeler: kurulum, listeyi okumak, öğeleri kapatıp açmak · AutoStart Manager">
+<meta name="twitter:description" content="AutoStart Manager'ı kurmak, başlangıç listesini ve etiketlerini okumak, her kaynak için bir öğeyi kapatmanın ne yaptığı, nasıl geri alınacağı ve sık sorulan sorular.">
+<meta name="twitter:image" content="https://kabutogames.vercel.app/tools/autostart-manager/og.png">
+<meta name="theme-color" content="#0e0d0c">
+<link rel="alternate" hreflang="en" href="https://kabutogames.vercel.app/tools/autostart-manager/docs/">
+<link rel="alternate" hreflang="tr" href="https://kabutogames.vercel.app/tools/autostart-manager/tr/docs/">
+<link rel="alternate" hreflang="x-default" href="https://kabutogames.vercel.app/tools/autostart-manager/docs/">
+<link rel="icon" href="../../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../site.css">
+<script>try{if(localStorage.getItem("asm-theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="kg" href="https://kabutogames.vercel.app/" title="KabutoGames"><img src="../../wordmark.png" width="307" height="116" alt="KabutoGames"></a>
+    <span class="sep" aria-hidden="true"></span>
+    <a class="brand" href="../" aria-label="AutoStart Manager, ana sayfa"><img src="../../icon.png" width="26" height="26" alt=""><span>AutoStart Manager</span></a>
+    <div class="links">
+      <a href="../#how" class="opt">Nasıl çalışır</a>
+      <a href="../features/">Özellikler</a>
+      <a href="../docs/" class="on">Belgeler</a>
+      <a href="../changelog/" class="opt">Değişiklikler</a>
+      <a href="../download/">İndir</a>
+    </div>
+    <div class="tools">
+      <button class="btn theme" id="theme" type="button" aria-label="Açık tema" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <a class="btn lang" id="lang" href="../../docs/" hreflang="en" lang="en" aria-label="English">EN</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <span class="caps">Belgeler</span>
+    <h1><em>AutoStart Manager</em> nasıl çalışır</h1>
+    <p class="sub">İndirmeden, bir anahtarı çevirdiğinde arka planda olanlara kadar.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap doc">
+    <aside class="toc"><div class="toc-list"><a href="#install">Kurulum</a><a href="#smartscreen">SmartScreen</a><a href="#first">İlk açılış ve yönetici izni</a><a href="#list">Listeyi okumak</a><a href="#switch">Öğeleri kapatıp açmak</a><a href="#undo">Bir değişikliği geri almak</a><a href="#processes">Süreçler sayfası</a><a href="#settings">Ayarlar</a><a href="#uninstall">Kaldırmak</a><a href="#privacy">Gizlilik</a><a href="#faq">SSS</a></div></aside>
+    <div class="prose">
+<h2 id="install">Kurulum</h2>
+<p>AutoStart Manager, Windows 10 1809 ve sonrası ile Windows 11'de (64-bit) çalışır. Tek, küçük bir exe'dir; kurulacak bir çalışma ortamı yoktur. İki indirme var:</p>
+<ul>
+<li><strong>Kurulum</strong> (<code>AutoStartManager-Setup.exe</code>): Türkçe ve İngilizce kurulum sihirbazı. <code>Program Files\KabutoGames\AutoStart Manager</code> klasörüne kurar, Başlat menüsüne bir kısayol ve işaretlersen masaüstüne bir kısayol ekler.</li>
+<li><strong>Taşınabilir</strong> (<code>AutoStartManager-portable.exe</code>): aynı uygulama, tek bir exe olarak. İstediğin yere koy ve çalıştır.</li>
+</ul>
+<p>İkisi de <a href="../download/">İndir sayfasında</a> ve <a href="https://github.com/Ege-BULUT/autostart-manager/releases">GitHub Releases</a>'ta.</p>
+
+<h2 id="smartscreen">SmartScreen</h2>
+<p>Exe henüz kod imzalı değil. Windows SmartScreen ilk çalıştırmayı <strong>Windows bilgisayarınızı korudu</strong> uyarısıyla durdurabilir. <strong>Ek bilgi</strong>'ye, ardından <strong>Yine de çalıştır</strong>'a tıkla.</p>
+
+<h2 id="first">İlk açılış ve yönetici izni</h2>
+<p>Uygulama normal kullanıcı olarak, UAC penceresi çıkmadan açılır ve bütün başlangıç kaynaklarını tarar. Her şeyi görebilir, sana ait öğeleri değiştirebilirsin: kendi Run anahtarların, Başlangıç klasörün, Store uygulamaların ve kendi zamanlanmış görevlerin.</p>
+<p>Bazı öğeleri değiştirmek için yönetici izni gerekir: servisler, tüm kullanıcıların Run anahtarları ve Başlangıç klasörü, sistem olarak çalışan görevler. Yönetici olarak çalışmıyorsan listenin üstündeki uyarı şeridi bunu söyler. Oradan ya da Ayarlar'dan <strong>Yönetici olarak yeniden başlat</strong>'a tıkla, UAC penceresini onayla; uygulama tam yetkiyle yeniden açılır. Onaylamazsan şu anki yetkileriyle çalışmaya devam eder.</p>
+
+<h2 id="list">Listeyi okumak</h2>
+<p>Başlangıç uygulamaları sayfası dört kutucukla açılır: <strong>Açık başlangıç öğesi</strong>, <strong>Microsoft dışı açık öğe</strong>, <strong>Görev Yöneticisi'nin göremedikleri</strong> ve <strong>Şu an çalışanlar</strong>. Altında filtreler var: Tümü, Uygulamalar, Zamanlanmış görevler, Servisler ve Görev Yöneticisi'nde görünmeyenler, her birinin yanında sayısıyla. Arama kutusu ada, yayıncıya ve komuta bakar.</p>
+<table>
+<thead><tr><th>Sütun</th><th>Ne gösterir</th></tr></thead>
+<tbody>
+<tr><td>Ad</td><td>Kaydın adı ve etiketleri</td></tr>
+<tr><td>Yayıncı</td><td>Program dosyasının sürüm bilgisinden</td></tr>
+<tr><td>Durum</td><td>Anahtar: Etkin ya da Devre dışı</td></tr>
+<tr><td>Kaynak</td><td>Kayıt defteri (Run), Başlangıç klasörü, Mağaza uygulaması, Zamanlanmış görev, Servis, Gizli kayıt defteri ya da Winlogon</td></tr>
+<tr><td>Kimin için</td><td>Bu kullanıcı, Tüm kullanıcılar, Sistem ya da Kullanıcı grubu</td></tr>
+<tr><td>Çalışıyor</td><td>Programı şu an çalışıyorsa Evet</td></tr>
+</tbody></table>
+<h3>Etiketler</h3>
+<ul>
+<li><span class="tag">GİZLİ</span> Görev Yöneticisi'nin Başlangıç uygulamaları sayfası bu öğeyi gösteremez, yani orada kapatamazsın.</li>
+<li><span class="tag miss">DOSYA YOK</span> Kaydın gösterdiği program dosyası artık yok. Kayıt geride kalmıştır ve işe yarar bir şey yapmaz.</li>
+<li><strong>Microsoft</strong> öğeleri işaretlidir ve varsayılan olarak gizlenir. Görmek için listenin üstündeki <strong>Microsoft'u gizle</strong> anahtarını ya da ayarı kapat.</li>
+</ul>
+<h3>Ayrıntılar ve eylemler</h3>
+<p>Ayrıntı bölmesini açmak için bir satıra çift tıkla: yayıncı, kaynak, ne zaman başladığı (örneğin oturum açılınca, bilgisayar açılınca, açılıştan biraz sonra ya da oturum kilidi / bağlantı değişince), kimin için çalıştığı, hesap, komut, program dosyası ve kaydın yeri. Aynı eylemler sağ tık menüsünde de var: <strong>Devre dışı bırak</strong> ya da <strong>Etkinleştir</strong>, <strong>Görevi sonlandır</strong>, <strong>Dosya konumunu aç</strong>, <strong>Kaydın bulunduğu yeri aç</strong> ve <strong>Komutu kopyala</strong>.</p>
+<p>Kaydın bulunduğu yeri aç, seni doğru araca götürür: anahtarın üzerinde Kayıt Defteri Düzenleyicisi, Görev Zamanlayıcı, Hizmetler, Başlangıç klasörü ya da Windows'un Başlangıç uygulamaları ayarları.</p>
+
+<h2 id="switch">Öğeleri kapatıp açmak</h2>
+<p>Her öğenin bir anahtarı var. Neyi değiştirdiği kaynağa göre farklıdır; hiçbir şey silinmez.</p>
+<table>
+<thead><tr><th>Kaynak</th><th>Kapatınca ne olur</th></tr></thead>
+<tbody>
+<tr><td>Run anahtarları, Başlangıç klasörleri</td><td><code>...\Explorer\StartupApproved</code> altındaki <code>StartupApproved</code> işareti kapalıya çekilir. Görev Yöneticisi de aynı işareti yazar, bu yüzden ikisi hep aynı durumu gösterir. Kaydın kendisi yerinde kalır.</td></tr>
+<tr><td>Gizli kayıt defteri değerleri</td><td>Değer, kendi anahtarının altındaki bir <code>AutorunsDisabled</code> alt anahtarına taşınır; Sysinternals Autoruns'ın kullandığı düzen budur. Windows bu alt anahtarı okumaz, program da başlamaz. Açınca değer yerine geri taşınır.</td></tr>
+<tr><td>Zamanlanmış görevler</td><td>Görev, Görev Zamanlayıcı üzerinden devre dışı bırakılır; orada kendin yapmışsın gibi.</td></tr>
+<tr><td>Servisler</td><td>Başlangıç türü El ile yapılır, böylece servise ihtiyaç duyan bir uygulama onu yine başlatabilir. Önceki başlangıç türü, Otomatik ya da Otomatik (Gecikmeli Başlatma), <code>HKLM\SOFTWARE\KabutoGames\AutoStart Manager\Services</code> altına kaydedilir.</td></tr>
+<tr><td>Store uygulamaları</td><td>Uygulamanın başlangıç görevi kapatılır.</td></tr>
+</tbody></table>
+<p>Microsoft ve Windows öğeleri ile tüm servisler, değişmeden önce onay ister. Windows'un bir ilke ya da sistem ayarıyla yönettiği öğeler değiştirilemez; uygulama bunu söyler.</p>
+
+<h2 id="undo">Bir değişikliği geri almak</h2>
+<p>Öğeyi yeniden aç. Run anahtarları ve Başlangıç klasörü öğelerinin işareti geri gelir, gizli değerler yerine taşınır, zamanlanmış görevler etkinleşir, Store uygulamalarının başlangıç görevi açılır, servisler de kaydedilen yedekten okunan eski başlangıç türlerine döner.</p>
+
+<h2 id="processes">Süreçler sayfası</h2>
+<p>Süreçler, çalışan her süreci PID'i, kullanıcısı, onu başlatan süreç, başlama zamanı, yayıncısı ve son sütunda onu getiren başlangıç kaydı ya da servisle listeler. Microsoft süreçleri başlangıç listesindeki gibi gizlenir. Ada, yayıncıya ya da PID'e göre arayabilir, bir süreci sonlandırabilir, dosya konumunu açabilirsin.</p>
+<p>Kapattığın bir şey geri gelmeye devam ediyorsa buraya bak: Başlangıç kaydı sütununda bir servis ya da zamanlanmış görev yazıyorsa onu da kapat.</p>
+
+<h2 id="settings">Ayarlar</h2>
+<ul>
+<li><strong>Dil:</strong> Sistem, Türkçe ya da English. Sistem, Windows'un görüntüleme dilini izler.</li>
+<li><strong>Tema:</strong> Sistem, Açık ya da Koyu.</li>
+<li><strong>Microsoft ve Windows öğelerini gizle:</strong> varsayılan olarak açık; listeler senin kurduğun programlara odaklanır.</li>
+<li><strong>Yönetici olarak yeniden başlat</strong>, uygulama yönetici olarak çalışmıyorsa.</li>
+</ul>
+<p>Ayarlar <code>HKCU\Software\KabutoGames\AutoStart Manager</code> altında saklanır.</p>
+
+<h2 id="uninstall">Kaldırmak</h2>
+<p>Kurulu sürümü Ayarlar &gt; Uygulamalar'dan kaldır. Kaldırıcı uygulamayı, kısayollarını ve servis yedeği anahtarını, <code>HKLM\SOFTWARE\KabutoGames\AutoStart Manager</code>, siler. Kapattığın öğeler kapalı kalır, çünkü anahtarlar Windows'un kendisinde durur.</p>
+<p>Servisleri kapattıysan ve yeniden otomatik başlamalarını istiyorsan, kaldırmadan önce onları AutoStart Manager'da geri aç. Yedek anahtarı silindikten sonra başlangıç türlerini Hizmetler'den elle de ayarlayabilirsin. Taşınabilir exe'yi kaldırmaya gerek yok: silmen yeterli.</p>
+
+<h2 id="privacy">Gizlilik</h2>
+<p>AutoStart Manager tamamen çevrimdışı çalışır. Ağ erişimi yoktur, telemetri göndermez, hesap ya da giriş istemez. Okuduğu her şey bilgisayarında kalır; yazdığı tek şeyler yukarıdaki anahtarlar ve kendi ayarlarıdır.</p>
+
+<h2 id="faq">SSS</h2>
+<p class="q">Bu öğe neden Görev Yöneticisi'nde yok?</p>
+<p>Görev Yöneticisi'nin Başlangıç uygulamaları sayfası yalnızca Run anahtarlarını, Başlangıç klasörlerini ve Store uygulamalarını okur. Zamanlanmış görevler, servisler, policy Run anahtarları, RunOnce ve Winlogon değerleri de program başlatır ama orada listelenmez. AutoStart Manager bunları GİZLİ olarak etiketler.</p>
+<p class="q">Microsoft öğelerini kapatmak güvenli mi?</p>
+<p>Bazılarına Windows ya da sürücüler ihtiyaç duyar; bu yüzden varsayılan olarak gizlidirler ve değişmeden önce onay isterler. Bir öğenin ne yaptığından emin değilsen açık bırak. Hiçbir şey silinmediği için kapattığın her şeyi geri açabilirsin.</p>
+<p class="q">Bir şeyi kapattım, geri geldi. Neden?</p>
+<p>Pek çok uygulamanın birden fazla yolu vardır: bir Run anahtarı artı bir zamanlanmış görev ya da kendi servisinin başlattığı bir tepsi uygulaması. Süreçler sayfasını aç, o programın Başlangıç kaydı ve Başlatan sütunlarına bak, sonra zamanlanmış görevi ya da servisi de kapat. Bazı uygulamalar güncellendiğinde ya da açıldığında kaydını yeniden ekler.</p>
+<p class="q">Burada kapattığım şey Görev Yöneticisi'nde de kapanır mı?</p>
+<p>Run anahtarları ve Başlangıç klasörü öğeleri için evet: ikisi aynı StartupApproved işaretini kullanır, biri diğerinin değişikliğini görür.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="by" href="https://kabutogames.vercel.app/"><img class="wm" src="../../wordmark.png" width="307" height="116" alt="KabutoGames"><span>AutoStart Manager<br>KabutoGames yapımı</span></a>
+    <div class="fine"><span>© 2026 KabutoGames · <a href="https://github.com/Ege-BULUT/autostart-manager">Kaynak kodu GitHub'da</a> · Rune ile yapıldı (MIT)</span><span>Windows, Microsoft Corporation'ın markasıdır. KabutoGames'in Microsoft ile bir bağlantısı yoktur.</span></div>
+  </div>
+</footer>
+
+<script src="../../site.js"></script>
+</body>
+</html>

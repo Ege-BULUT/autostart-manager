@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoStart Manager: Windows ile başlayan her şey tek yerde</title>
+<meta name="description" content="AutoStart Manager, Windows ile başlayan her programı listeler: Run anahtarları, Başlangıç klasörleri, Store uygulamaları, zamanlanmış görevler, servisler ve Görev Yöneticisi'nin göstermediği gizli konumlar. Herhangi birini tek anahtarla kapatır, istediğinde geri açarsın. KabutoGames'ten Windows 10 ve 11 için küçük, yerel bir uygulama.">
+<link rel="canonical" href="https://kabutogames.vercel.app/tools/autostart-manager/tr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KabutoGames">
+<meta property="og:url" content="https://kabutogames.vercel.app/tools/autostart-manager/tr/">
+<meta property="og:title" content="AutoStart Manager: Windows ile başlayan her şey tek yerde">
+<meta property="og:description" content="AutoStart Manager, Windows ile başlayan her programı listeler: Run anahtarları, Başlangıç klasörleri, Store uygulamaları, zamanlanmış görevler, servisler ve Görev Yöneticisi'nin göstermediği gizli konumlar. Herhangi birini tek anahtarla kapatır, istediğinde geri açarsın. KabutoGames'ten Windows 10 ve 11 için küçük, yerel bir uygulama.">
+<meta property="og:image" content="https://kabutogames.vercel.app/tools/autostart-manager/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AutoStart Manager by KabutoGames">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AutoStart Manager: Windows ile başlayan her şey tek yerde">
+<meta name="twitter:description" content="AutoStart Manager, Windows ile başlayan her programı listeler: Run anahtarları, Başlangıç klasörleri, Store uygulamaları, zamanlanmış görevler, servisler ve Görev Yöneticisi'nin göstermediği gizli konumlar. Herhangi birini tek anahtarla kapatır, istediğinde geri açarsın. KabutoGames'ten Windows 10 ve 11 için küçük, yerel bir uygulama.">
+<meta name="twitter:image" content="https://kabutogames.vercel.app/tools/autostart-manager/og.png">
+<meta name="theme-color" content="#0e0d0c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "AutoStart Manager", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10 (1809 or later), Windows 11, 64-bit", "url": "https://kabutogames.vercel.app/tools/autostart-manager/", "downloadUrl": "https://github.com/Ege-BULUT/autostart-manager/releases/latest", "softwareVersion": "1.0.0", "datePublished": "2026-12-06", "image": "https://kabutogames.vercel.app/tools/autostart-manager/og.png", "description": "AutoStart Manager, Windows ile başlayan her programı listeler: Run anahtarları, Başlangıç klasörleri, Store uygulamaları, zamanlanmış görevler, servisler ve Görev Yöneticisi'nin göstermediği gizli konumlar. Herhangi birini tek anahtarla kapatır, istediğinde geri açarsın. KabutoGames'ten Windows 10 ve 11 için küçük, yerel bir uygulama.", "publisher": {"@type": "Organization", "name": "KabutoGames", "url": "https://kabutogames.vercel.app/"}, "author": {"@type": "Organization", "name": "KabutoGames", "url": "https://kabutogames.vercel.app/"}}</script>
+<link rel="alternate" hreflang="en" href="https://kabutogames.vercel.app/tools/autostart-manager/">
+<link rel="alternate" hreflang="tr" href="https://kabutogames.vercel.app/tools/autostart-manager/tr/">
+<link rel="alternate" hreflang="x-default" href="https://kabutogames.vercel.app/tools/autostart-manager/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../site.css">
+<script>try{if(localStorage.getItem("asm-theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="kg" href="https://kabutogames.vercel.app/" title="KabutoGames"><img src="../wordmark.png" width="307" height="116" alt="KabutoGames"></a>
+    <span class="sep" aria-hidden="true"></span>
+    <a class="brand" href="./" aria-label="AutoStart Manager, ana sayfa"><img src="../icon.png" width="26" height="26" alt=""><span>AutoStart Manager</span></a>
+    <div class="links">
+      <a href="#how" class="opt">Nasıl çalışır</a>
+      <a href="./features/">Özellikler</a>
+      <a href="./docs/">Belgeler</a>
+      <a href="./changelog/" class="opt">Değişiklikler</a>
+      <a href="./download/">İndir</a>
+    </div>
+    <div class="tools">
+      <button class="btn theme" id="theme" type="button" aria-label="Açık tema" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <a class="btn lang" id="lang" href="../" hreflang="en" lang="en" aria-label="English">EN</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <svg class="bg" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path class="src" d="M -80 70 C 330 70 420 400 720 400"/><path class="src run" style="animation-delay:-0.00s" d="M -80 70 C 330 70 420 400 720 400"/>
+    <path class="src" d="M -80 190 C 330 190 420 400 720 400"/><path class="src run" style="animation-delay:-0.83s" d="M -80 190 C 330 190 420 400 720 400"/>
+    <path class="src" d="M -80 310 C 330 310 420 400 720 400"/><path class="src run" style="animation-delay:-1.66s" d="M -80 310 C 330 310 420 400 720 400"/>
+    <path class="src" d="M -80 490 C 330 490 420 400 720 400"/><path class="src run" style="animation-delay:-2.49s" d="M -80 490 C 330 490 420 400 720 400"/>
+    <path class="src" d="M -80 610 C 330 610 420 400 720 400"/><path class="src run" style="animation-delay:-3.32s" d="M -80 610 C 330 610 420 400 720 400"/>
+    <path class="src" d="M -80 730 C 330 730 420 400 720 400"/><path class="src run" style="animation-delay:-4.15s" d="M -80 730 C 330 730 420 400 720 400"/>
+    <path class="trunk" d="M 720 400 H 1520"/><path class="trunk run" d="M 720 400 H 1520"/>
+    <circle class="ring" cx="720" cy="400" r="10"><animate attributeName="r" values="10;90" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle class="hub" cx="720" cy="400" r="8"/>
+  </svg>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="mark"><img src="../icon.png" width="256" height="256" alt=""><div><b>AutoStart Manager</b><span>1.0.0 · <a href="https://kabutogames.vercel.app/">KabutoGames</a> yapımı</span></div></div>
+      <h1>Windows ile başlayan her şey, <em>tek yerde.</em></h1>
+      <p class="lead">Pek çok tepsi uygulaması bilgisayar açılırken başlar ama Görev Yöneticisi'nin Başlangıç sekmesinde hiç görünmez; orada kapatacağın bir anahtar da olmaz. AutoStart Manager, Windows'un program başlattığı her yeri okur, Görev Yöneticisi'nin gösteremediklerini işaretler ve hepsini kapatıp yeniden açmanı sağlar.</p>
+      <div class="cta">
+        <a class="btn acc" href="download/">Windows için indir</a>
+        <a class="btn" href="#how">Nasıl çalışır</a>
+      </div>
+      <div class="ticker"><span>Windows 10 1809+ · 11 · <b>64-bit</b></span><span>Yerel Rust ve Rune</span><span>Yönetici izni gerekmez</span><span>Hiçbir şey silinmez</span></div>
+    </div>
+    <div class="shot"><img class="th-dark" src="../img/tr/startup-dark.webp" width="1600" height="1000" alt="AutoStart Manager'ın Başlangıç uygulamaları sayfası: özet kutucukları, filtreler ve anahtarları, kaynakları ve GİZLİ etiketleriyle başlangıç öğeleri" fetchpriority="high" decoding="async"><img class="th-light" src="../img/tr/startup-light.webp" width="1600" height="1000" alt="AutoStart Manager'ın Başlangıç uygulamaları sayfası: özet kutucukları, filtreler ve anahtarları, kaynakları ve GİZLİ etiketleriyle başlangıç öğeleri" loading="lazy" decoding="async"></div>
+  </div>
+</header>
+
+<svg class="divider" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 54 C 360 54 520 16 720 35 S 1080 16 1440 16"/><path class="run" d="M0 54 C 360 54 520 16 720 35 S 1080 16 1440 16"/><path d="M0 16 C 360 16 520 54 720 35 S 1080 54 1440 54"/><path class="run" style="animation-delay:-2s" d="M0 16 C 360 16 520 54 720 35 S 1080 54 1440 54"/></svg>
+
+<section id="how">
+  <div class="wrap">
+    <span class="caps">Nasıl çalışır</span>
+    <h2>Görev Yöneticisi üç yere bakar. <em>Windows'ta daha fazlası var.</em></h2>
+    <p class="sub">Windows programları kayıt defterindeki Run anahtarlarından, Başlangıç klasörlerinden, Store uygulamalarından, Görev Zamanlayıcı'dan, servis listesinden ve birkaç eski kayıt defteri değerinden başlatır. Görev Yöneticisi'nin Başlangıç uygulamaları sayfası yalnızca ilk üçünü okur.</p>
+
+    <div class="stage reveal">
+      <div class="stage-head"><span class="caps">01</span><h3>Altı kaynak, tek liste</h3><p>Görev Yöneticisi'nin gösterdiği her şey burada da var; göstermedikleri de yanında.</p></div>
+        <div class="scroll"><svg viewBox="0 0 1100 400" role="img" aria-label="Altı başlangıç kaynağı: Görev Yöneticisi'nin Başlangıç uygulamaları sayfası üçünü okur, AutoStart Manager altısını da">
+        <path id="w0" class="wire" d="M 350 43 C 560 43 520 286 730 286"/>
+        <path class="wire hot" style="animation-delay:-0.0s" d="M 350 43 C 560 43 520 286 730 286"/>
+        <path class="wire" d="M 350 43 C 560 43 520 88 730 88"/>
+        <path id="w1" class="wire" d="M 350 105 C 560 105 520 286 730 286"/>
+        <path class="wire hot" style="animation-delay:-0.2s" d="M 350 105 C 560 105 520 286 730 286"/>
+        <path class="wire" d="M 350 105 C 560 105 520 88 730 88"/>
+        <path id="w2" class="wire" d="M 350 167 C 560 167 520 286 730 286"/>
+        <path class="wire hot" style="animation-delay:-0.4s" d="M 350 167 C 560 167 520 286 730 286"/>
+        <path class="wire" d="M 350 167 C 560 167 520 88 730 88"/>
+        <path id="w3" class="wire" d="M 350 229 C 560 229 520 286 730 286"/>
+        <path class="wire hot" style="animation-delay:-0.6s" d="M 350 229 C 560 229 520 286 730 286"/>
+        <path id="w4" class="wire" d="M 350 291 C 560 291 520 286 730 286"/>
+        <path class="wire hot" style="animation-delay:-0.8s" d="M 350 291 C 560 291 520 286 730 286"/>
+        <path id="w5" class="wire" d="M 350 353 C 560 353 520 286 730 286"/>
+        <path class="wire hot" style="animation-delay:-1.0s" d="M 350 353 C 560 353 520 286 730 286"/>
+        <g class="node" transform="translate(20 18)"><rect class="box" width="330" height="50" rx="12"/><text class="t" x="18" y="22">Kayıt defteri Run anahtarları</text><text class="s" x="18" y="40">bu kullanıcı · tüm kullanıcılar · 32-bit</text></g>
+        <g class="node" transform="translate(20 80)"><rect class="box" width="330" height="50" rx="12"/><text class="t" x="18" y="22">Başlangıç klasörleri</text><text class="s" x="18" y="40">seninki ve tüm kullanıcılarınki</text></g>
+        <g class="node" transform="translate(20 142)"><rect class="box" width="330" height="50" rx="12"/><text class="t" x="18" y="22">Microsoft Store uygulamaları</text><text class="s" x="18" y="40">başlangıç görevleri</text></g>
+        <g class="node" transform="translate(20 204)"><rect class="box" width="330" height="50" rx="12"/><text class="t" x="18" y="22">Zamanlanmış görevler</text><text class="s" x="18" y="40">oturum açılınca, açılışta, oturum değişince</text></g>
+        <g class="node" transform="translate(20 266)"><rect class="box" width="330" height="50" rx="12"/><text class="t" x="18" y="22">Otomatik başlayan servisler</text><text class="s" x="18" y="40">Windows ile başlamaya ayarlı</text></g>
+        <g class="node" transform="translate(20 328)"><rect class="box" width="330" height="50" rx="12"/><text class="t" x="18" y="22">Gizli konumlar</text><text class="s" x="18" y="40">policy Run · RunOnce · Winlogon</text></g>
+        <g class="node tm" transform="translate(730 30)"><rect class="box" width="350" height="116" rx="16"/><text class="t" x="20" y="36">Görev Yöneticisi › Başlangıç</text><text class="s" x="20" y="64">Run anahtarları · klasörler · Store</text><text class="x" x="20" y="90">görev, servis, gizli değer yok</text></g>
+        <g class="node app" transform="translate(730 200)"><rect class="box" width="350" height="176" rx="18"/><image href="../icon.png" x="20" y="18" width="48" height="48"/><text class="t" x="82" y="40">AutoStart Manager</text><text class="s" x="82" y="60">altı kaynak, tek liste</text><g class="chip" transform="translate(20 92)"><rect width="54" height="22" rx="5"/><text x="8" y="15">GİZLİ</text></g><g class="chip miss" transform="translate(82 92)"><rect width="84" height="22" rx="5"/><text x="8" y="15">DOSYA YOK</text></g><g class="chip ms" transform="translate(174 92)"><rect width="84" height="22" rx="5"/><text x="8" y="15">MICROSOFT</text></g><text class="s" x="20" y="148">istediğini kapat, sonra geri aç</text></g>
+        <circle class="pkt" r="5"><animateMotion dur="3s" begin="0.0s" repeatCount="indefinite"><mpath href="#w0"/></animateMotion></circle>
+        <circle class="pkt" r="5"><animateMotion dur="3s" begin="0.5s" repeatCount="indefinite"><mpath href="#w1"/></animateMotion></circle>
+        <circle class="pkt" r="5"><animateMotion dur="3s" begin="1.0s" repeatCount="indefinite"><mpath href="#w2"/></animateMotion></circle>
+        <circle class="pkt" r="5"><animateMotion dur="3s" begin="1.5s" repeatCount="indefinite"><mpath href="#w3"/></animateMotion></circle>
+        <circle class="pkt" r="5"><animateMotion dur="3s" begin="2.0s" repeatCount="indefinite"><mpath href="#w4"/></animateMotion></circle>
+        <circle class="pkt" r="5"><animateMotion dur="3s" begin="2.5s" repeatCount="indefinite"><mpath href="#w5"/></animateMotion></circle>
+        </svg></div>
+    </div>
+
+    <div class="stage reveal">
+      <div class="stage-head"><span class="caps">02</span><h3>Uzun listeden kısa listeye</h3></div>
+        <div class="steps">
+        <div class="rail" aria-hidden="true"><svg viewBox="0 0 1000 30" preserveAspectRatio="none"><path d="M0 15 C 100 0 150 30 250 15 S 400 0 500 15 S 650 30 750 15 S 900 0 1000 15" fill="none" stroke="var(--edge)" stroke-width="2"/><circle r="6" fill="var(--acc)"><animateMotion dur="10s" repeatCount="indefinite" path="M0 15 C 100 0 150 30 250 15 S 400 0 500 15 S 650 30 750 15 S 900 0 1000 15"/></circle></svg></div>
+        <div class="step"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div><span class="n">01</span><h4>Bak</h4><p>Uygulamayı aç. Liste her kaynaktan dolar; Microsoft öğeleri sen isteyene kadar gizli kalır.</p></div>
+        <div class="step"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></div><span class="n">02</span><h4>Oku</h4><p>Her satırda yayıncı, kaynak, kimin için çalıştığı ve şu an çalışıp çalışmadığı yazar.</p></div>
+        <div class="step"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="4"/><circle cx="16" cy="12" r="2"/></svg></div><span class="n">03</span><h4>Kapat</h4><p>Anahtarı çevir, öğe kapansın. Microsoft öğeleri ve servisler önce onay ister.</p></div>
+        <div class="step"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4v6h6M20 20v-6h-6"/><path d="M5 10a7 7 0 0 1 12-3l3 3M19 14a7 7 0 0 1-12 3l-3-3"/></svg></div><span class="n">04</span><h4>İzle</h4><p>Bir şey kapattıkça geri geliyorsa Süreçler sayfası onu hangi kaydın ya da servisin başlattığını gösterir.</p></div>
+        <div class="step"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg></div><span class="n">05</span><h4>Geri al</h4><p>Anahtarı yeniden aç. Hiçbir şey silinmediği için öğe eskisi gibi döner.</p></div>
+        </div>
+    </div>
+
+    <div class="stage reveal">
+      <div class="stage-head"><span class="caps">03</span><h3>Anahtar neyi değiştirir</h3><p>Her kaynak, Windows'un kendi yöntemiyle kapatılır.</p></div>
+      <div class="land anim"><table>
+        <thead><tr><th>Kaynak</th><th>Kapatınca</th><th>Açınca</th></tr></thead>
+        <tbody>
+        <tr><td>Run anahtarları, Başlangıç klasörleri</td><td>Windows'un kendi <code>StartupApproved</code> işaretini değiştirir; Görev Yöneticisi de aynı işareti yazdığı için ikisi aynı durumu gösterir</td><td>İşareti geri alır</td></tr>
+        <tr><td>Gizli kayıt defteri değerleri</td><td>Değeri, Sysinternals Autoruns'ın kullandığı düzende bir <code>AutorunsDisabled</code> alt anahtarına taşır</td><td>Değeri yerine geri taşır</td></tr>
+        <tr><td>Zamanlanmış görevler</td><td>Görevi Görev Zamanlayıcı üzerinden devre dışı bırakır</td><td>Yeniden etkinleştirir</td></tr>
+        <tr><td>Servisler</td><td>Başlangıç türünü El ile yapar, böylece servise ihtiyaç duyan uygulamalar onu yine başlatabilir; önceki türün Otomatik mi yoksa Otomatik (Gecikmeli Başlatma) mı olduğunu da hatırlar</td><td>Hatırlanan başlangıç türünü geri yükler</td></tr>
+        <tr><td>Store uygulamaları</td><td>Uygulamanın başlangıç görevini kapatır</td><td>Yeniden açar</td></tr>
+        </tbody></table></div>
+      <p class="note">Hiçbir şey silinmez. Microsoft ve Windows öğeleri ile tüm servisler, değişmeden önce onay ister.</p>
+    </div>
+    <a class="more" href="docs/">Belgeleri oku →</a>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <span class="caps">Özellikler</span>
+    <h2>Her başlangıç kaydı bir satır, <em>bütün ayrıntılarıyla</em></h2>
+    <p class="sub">Her satırın bir anahtarı, sağ tık menüsü ve ayrıntı bölmesi var. Ada, yayıncıya ya da komuta göre ara, türüne göre süz.</p>
+    <div class="grid">
+      <div class="card reveal"><span class="k">HER KAYNAK</span><h3>Run anahtarlarından servislere</h3><p>Senin, tüm kullanıcıların ve 32-bit uygulamaların Run anahtarları, Başlangıç klasörleri, Store uygulamaları, zamanlanmış görevler, otomatik başlayan servisler ve gizli konumlar.</p></div>
+      <div class="card reveal"><span class="k">GİZLİ</span><h3>Görev Yöneticisi göremiyorsa işaretli</h3><p>Görev Yöneticisi'nin gösteremediği her öğede GİZLİ etiketi var; tek bir filtre yalnızca onları listeler. Program dosyası silinmiş kayıtlarda DOSYA YOK yazar.</p></div>
+      <div class="card reveal"><span class="k">UYUMLU</span><h3>Görev Yöneticisi'yle aynı işaret</h3><p>Run anahtarları ve Başlangıç klasörü öğeleri Windows'un StartupApproved işaretiyle açılıp kapanır; değişikliği Görev Yöneticisi de görür.</p></div>
+      <div class="card reveal"><span class="k">GERİ ALINIR</span><h3>Hiçbir şey silinmez</h3><p>Gizli değerler bir alt anahtara taşınır, servisler eski başlangıç türleri hatırlanarak El ile yapılır. Öğeyi açınca her şey yerine döner.</p></div>
+      <div class="card reveal"><span class="k">NEDEN</span><h3>Geri getireni bul</h3><p>Süreçler sayfası çalışan her süreci, onu başlatan süreçle ve arkasındaki başlangıç kaydı ya da servisle birlikte listeler.</p></div>
+      <div class="card reveal"><span class="k">YÖNETİCİSİZ</span><h3>Yönetici izni olmadan açılır</h3><p>Her şeyi gör, kendi öğelerini normal kullanıcı olarak değiştir. Servisler, tüm kullanıcı anahtarları ve sistem görevleri için yönetici olarak yeniden başlat.</p></div>
+    </div>
+    <a class="more" href="features/">Tüm özellikler →</a>
+  </div>
+</section>
+
+<section id="screens">
+  <div class="wrap">
+    <span class="caps">Uygulama</span>
+    <h2>Görev Yöneticisi gibi görünür, <em>daha fazlasını görür</em></h2>
+    <p class="sub">Pencere, Windows 11 Görev Yöneticisi'nin görünümünü koyu ve açık temada izler. Aşağıdaki ekran görüntüleri bu sayfanın temasına uyar ve örnek veriyle hazırlandı.</p>
+    <div class="gallery">
+      <figure class="reveal"><img class="th-dark" src="../img/tr/hidden-dark.webp" width="1600" height="1000" alt="Görev Yöneticisi'nde görünmeyenler filtresi" loading="lazy" decoding="async"><img class="th-light" src="../img/tr/hidden-light.webp" width="1600" height="1000" alt="Görev Yöneticisi'nde görünmeyenler filtresi" loading="lazy" decoding="async"><figcaption>Görev Yöneticisi'nde görünmeyenler: yalnızca Başlangıç sekmesinin gösteremedikleri</figcaption></figure>
+      <figure class="reveal"><img class="th-dark" src="../img/tr/details-dark.webp" width="1600" height="1000" alt="Bir başlangıç öğesinin ayrıntı bölmesi" loading="lazy" decoding="async"><img class="th-light" src="../img/tr/details-light.webp" width="1600" height="1000" alt="Bir başlangıç öğesinin ayrıntı bölmesi" loading="lazy" decoding="async"><figcaption>Bir satıra çift tıkla, ayrıntıları ve eylemleri açılsın</figcaption></figure>
+      <figure class="reveal"><img class="th-dark" src="../img/tr/processes-dark.webp" width="1600" height="1000" alt="Süreçler sayfası" loading="lazy" decoding="async"><img class="th-light" src="../img/tr/processes-light.webp" width="1600" height="1000" alt="Süreçler sayfası" loading="lazy" decoding="async"><figcaption>Süreçler: her birini kim başlattı, hangi kayıt getirdi</figcaption></figure>
+      <figure class="reveal"><img class="th-dark" src="../img/tr/settings-dark.webp" width="1600" height="1000" alt="Ayarlar penceresi" loading="lazy" decoding="async"><img class="th-light" src="../img/tr/settings-light.webp" width="1600" height="1000" alt="Ayarlar penceresi" loading="lazy" decoding="async"><figcaption>Ayarlar: dil, tema ve Microsoft öğeleri</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="safe">
+  <div class="wrap">
+    <span class="caps">Güvenli varsayılanlar</span>
+    <h2>Neler yapar, <em>neleri yapmaz</em></h2>
+    <p class="sub">Windows'un her kayıt türü için zaten sunduğu anahtarı değiştirir; kaydın kendisine dokunmaz.</p>
+    <div class="cols">
+      <div class="box yes reveal">
+        <h3>Neler yapabilirsin</h3>
+        <ul>
+          <li><strong>Öğeleri kapatıp açmak:</strong> listeden ya da ayrıntı bölmesinden, tek anahtarla.</li>
+          <li><strong>Çalışan bir görevi sonlandırmak</strong> ve dosya konumunu açmak.</li>
+          <li><strong>Kaydın bulunduğu yeri açmak:</strong> anahtarın üzerinde Kayıt Defteri Düzenleyicisi, Görev Zamanlayıcı, Hizmetler, Başlangıç klasörü ya da Başlangıç uygulamaları ayarları.</li>
+          <li><strong>Komutu kopyalamak.</strong></li>
+          <li><strong>Süzmek:</strong> Tümü, Uygulamalar, Zamanlanmış görevler, Servisler ve Görev Yöneticisi'nde görünmeyenler; ada, yayıncıya ya da komuta göre arama.</li>
+        </ul>
+      </div>
+      <div class="box no reveal">
+        <h3>Neleri yapmaz</h3>
+        <ul>
+          <li><strong>Bir şey silmez:</strong> kayıtlar da program dosyaları da yerinde kalır.</li>
+          <li><strong>Microsoft ya da Windows öğelerini, servisleri sormadan değiştirmez.</strong> Microsoft öğeleri varsayılan olarak gizlidir.</li>
+          <li><strong>Servisi tamamen devre dışı bırakmaz:</strong> El ile yapar, böylece ona ihtiyaç duyan bir uygulama onu yine başlatabilir.</li>
+          <li><strong>İnternete çıkmaz:</strong> ağ erişimi yoktur, telemetri göndermez.</li>
+          <li><strong>Açılırken yönetici izni istemez:</strong> yalnızca Yönetici olarak yeniden başlat'ı seçtiğinde.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="writes">
+  <div class="wrap split">
+    <div>
+      <span class="caps">Bilgisayarında</span>
+      <h2>Neyi nereye yazar.</h2>
+      <pre class="tree"><span class="r">HKCU\Software\KabutoGames\AutoStart Manager</span>
+    <span class="c"># dil, tema, Microsoft öğelerini gizle</span>
+<span class="r">HKLM\SOFTWARE\KabutoGames\AutoStart Manager\</span>
+└── Services\   <span class="c"># kapattığın her servisin başlangıç türü</span>
+...\Explorer\StartupApproved\
+├── Run\        <span class="c"># Görev Yöneticisi'nin de kullandığı açık/kapalı işareti</span>
+└── StartupFolder\
+&lt;gizli Run anahtarı&gt;\AutorunsDisabled\
+                <span class="c"># kapalıyken gizli değerler</span></pre>
+    </div>
+    <div class="box reveal" style="margin-top:58px">
+      <h3>Bilgisayarından çıkmaz</h3>
+      <ul>
+        <li>Tamamen çevrimdışı çalışır, hiç ağ erişimi yoktur</li>
+        <li>Telemetri yok, hesap yok, giriş yok</li>
+        <li>Tek küçük bir exe, kurulacak bir çalışma ortamı yok</li>
+        <li>Ayarlar kendi kayıt defterinde kalır</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="toolkit">
+  <div class="wrap">
+    <span class="caps">KabutoGames araçları</span>
+    <h2>Hafif bir oyun bilgisayarı için <em>araçların ilki</em></h2>
+    <p class="sub">AutoStart Manager çıktı. Diğer üçü planlanıyor, henüz yayımlanmadı.</p>
+      <div class="fam">
+      <a class="fm here" href="./"><svg viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path class="fb" d="M0 44 C 60 44 80 14 120 14 S 180 30 210 30 S 260 20 300 20"/><path class="fr" d="M0 44 C 60 44 80 14 120 14 S 180 30 210 30 S 260 20 300 20"/></svg><span class="fk">Çıktı</span><b>AutoStart Manager</b><span class="fl">Windows ile başlayan her şey, tek yerde.</span><span class="fh">buradasın</span></a>
+      <div class="fm soon"><svg viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path class="fb" d="M0 40 H 70 L 90 18 H 130 L 150 40 H 300"/><path class="fr" d="M0 40 H 70 L 90 18 H 130 L 150 40 H 300"/></svg><span class="fk">Planlanıyor</span><b>Clean</b><span class="fl">Tek tıkla gereksiz dosya temizleyici. Önerilen öğeler seçili gelir, her şeyi gözden geçirebilirsin.</span></div>
+      <div class="fm soon"><svg viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path class="fb" d="M0 46 H 40 V 26 H 90 V 36 H 140 V 14 H 200 V 30 H 300"/><path class="fr" d="M0 46 H 40 V 26 H 90 V 36 H 140 V 14 H 200 V 30 H 300"/></svg><span class="fk">Planlanıyor</span><b>Disk map</b><span class="fl">Disklerin için hızlı bir ağaç haritası: içine in, klasörde göster, sil.</span></div>
+      <div class="fm soon"><svg viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path class="fb" d="M0 30 C 30 30 40 12 60 12 S 90 46 120 46 S 150 22 180 22 S 220 38 300 38"/><path class="fr" d="M0 30 C 30 30 40 12 60 12 S 90 46 120 46 S 150 22 180 22 S 220 38 300 38"/></svg><span class="fk">Planlanıyor</span><b>RAM manager</b><span class="fl">RAM'i ve işlemciyi yoran arka plan uygulamalarını kapat, onları yeniden başlatan her şeyi de kapat.</span></div>
+      </div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap">
+    <span class="caps">İndir</span>
+    <h2><em>AutoStart Manager</em>'ı indir.</h2>
+    <div class="dl">
+      <a class="os main" href="https://github.com/Ege-BULUT/autostart-manager/releases/latest/download/AutoStartManager-Setup.exe"><b>Kurulum</b><span>Windows 10 1809+ / 11 · 64-bit</span><i>AutoStartManager-Setup.exe ↓</i></a>
+      <a class="os" href="https://github.com/Ege-BULUT/autostart-manager/releases/latest/download/AutoStartManager-portable.exe"><b>Taşınabilir</b><span>tek exe, kurulum yok</span><i>AutoStartManager-portable.exe ↓</i></a>
+      <a class="os" href="https://github.com/Ege-BULUT/autostart-manager/releases"><b>Tüm sürümler</b><span>GitHub'da</span><i>Sürümler sayfası →</i></a>
+    </div>
+    <p class="note">Kurulum Türkçe ve İngilizcedir. Uygulamayı <code>Program Files\KabutoGames\AutoStart Manager</code> klasörüne kurar, Başlat menüsüne bir kısayol ve istersen masaüstüne bir kısayol ekler; Ayarlar &gt; Uygulamalar'dan kaldırılabilir.</p>
+    <p class="note">Exe henüz kod imzalı değil, bu yüzden Windows SmartScreen <b>Windows bilgisayarınızı korudu</b> uyarısı gösterebilir. <b>Ek bilgi</b>'ye, ardından <b>Yine de çalıştır</b>'a tıkla.</p>
+    <a class="more" href="download/">İndirme sayfası →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="by" href="https://kabutogames.vercel.app/"><img class="wm" src="../wordmark.png" width="307" height="116" alt="KabutoGames"><span>AutoStart Manager<br>KabutoGames yapımı</span></a>
+    <div class="fine"><span>© 2026 KabutoGames · <a href="https://github.com/Ege-BULUT/autostart-manager">Kaynak kodu GitHub'da</a> · Rune ile yapıldı (MIT)</span><span>Windows, Microsoft Corporation'ın markasıdır. KabutoGames'in Microsoft ile bir bağlantısı yoktur.</span></div>
+  </div>
+</footer>
+
+<script src="../site.js"></script>
+</body>
+</html>

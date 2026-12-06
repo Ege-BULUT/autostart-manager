@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Docs: install, read the list, turn items off and on · AutoStart Manager</title>
+<meta name="description" content="How to install AutoStart Manager, read the startup list and its tags, what turning an item off does for each source, how to undo it, and answers to common questions.">
+<link rel="canonical" href="https://kabutogames.vercel.app/tools/autostart-manager/docs/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KabutoGames">
+<meta property="og:url" content="https://kabutogames.vercel.app/tools/autostart-manager/docs/">
+<meta property="og:title" content="Docs: install, read the list, turn items off and on · AutoStart Manager">
+<meta property="og:description" content="How to install AutoStart Manager, read the startup list and its tags, what turning an item off does for each source, how to undo it, and answers to common questions.">
+<meta property="og:image" content="https://kabutogames.vercel.app/tools/autostart-manager/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AutoStart Manager by KabutoGames">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Docs: install, read the list, turn items off and on · AutoStart Manager">
+<meta name="twitter:description" content="How to install AutoStart Manager, read the startup list and its tags, what turning an item off does for each source, how to undo it, and answers to common questions.">
+<meta name="twitter:image" content="https://kabutogames.vercel.app/tools/autostart-manager/og.png">
+<meta name="theme-color" content="#0e0d0c">
+<link rel="alternate" hreflang="en" href="https://kabutogames.vercel.app/tools/autostart-manager/docs/">
+<link rel="alternate" hreflang="tr" href="https://kabutogames.vercel.app/tools/autostart-manager/tr/docs/">
+<link rel="alternate" hreflang="x-default" href="https://kabutogames.vercel.app/tools/autostart-manager/docs/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../site.css">
+<script>try{if(localStorage.getItem("asm-theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="kg" href="https://kabutogames.vercel.app/" title="KabutoGames"><img src="../wordmark.png" width="307" height="116" alt="KabutoGames"></a>
+    <span class="sep" aria-hidden="true"></span>
+    <a class="brand" href="../" aria-label="AutoStart Manager, home"><img src="../icon.png" width="26" height="26" alt=""><span>AutoStart Manager</span></a>
+    <div class="links">
+      <a href="../#how" class="opt">How it works</a>
+      <a href="../features/">Features</a>
+      <a href="../docs/" class="on">Docs</a>
+      <a href="../changelog/" class="opt">Changelog</a>
+      <a href="../download/">Download</a>
+    </div>
+    <div class="tools">
+      <button class="btn theme" id="theme" type="button" aria-label="Light theme" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <a class="btn lang" id="lang" href="../tr/docs/" hreflang="tr" lang="tr" aria-label="Türkçe">TR</a>
+    </div>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <span class="caps">Docs</span>
+    <h1>How <em>AutoStart Manager</em> works</h1>
+    <p class="sub">From the download to what happens under the hood when you flip a switch.</p>
+  </div>
+</header>
+
+<section>
+  <div class="wrap doc">
+    <aside class="toc"><div class="toc-list"><a href="#install">Install</a><a href="#smartscreen">SmartScreen</a><a href="#first">First run and admin rights</a><a href="#list">Reading the list</a><a href="#switch">Turning items off and on</a><a href="#undo">Undoing a change</a><a href="#processes">The Processes page</a><a href="#settings">Settings</a><a href="#uninstall">Uninstalling</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a></div></aside>
+    <div class="prose">
+<h2 id="install">Install</h2>
+<p>AutoStart Manager runs on Windows 10 1809 or later and Windows 11, 64-bit. It is one small exe with no runtime to install. There are two downloads:</p>
+<ul>
+<li><strong>Installer</strong> (<code>AutoStartManager-Setup.exe</code>): setup in Turkish and English. It installs to <code>Program Files\KabutoGames\AutoStart Manager</code>, adds a Start menu shortcut and, if you tick it, a desktop shortcut.</li>
+<li><strong>Portable</strong> (<code>AutoStartManager-portable.exe</code>): the same app as a single exe. Put it anywhere and run it.</li>
+</ul>
+<p>Both are on the <a href="../download/">Download page</a> and on <a href="https://github.com/Ege-BULUT/autostart-manager/releases">GitHub Releases</a>.</p>
+
+<h2 id="smartscreen">SmartScreen</h2>
+<p>The exe isn't code-signed yet. Windows SmartScreen may stop the first run with <strong>Windows protected your PC</strong>. Click <strong>More info</strong>, then <strong>Run anyway</strong>.</p>
+
+<h2 id="first">First run and admin rights</h2>
+<p>The app opens as a normal user, without a UAC prompt, and scans every startup source. You can see everything and change the items that belong to you: your own Run keys, your Startup folder, your Store apps and your own scheduled tasks.</p>
+<p>Some items need administrator rights to change: services, the all-users Run keys and Startup folder, and tasks that run as the system. When you are not running as administrator, a banner over the list says so. Click <strong>Restart as administrator</strong> there or in Settings, accept the UAC prompt, and the app opens again with full rights. If you decline, it keeps running with its current rights.</p>
+
+<h2 id="list">Reading the list</h2>
+<p>The Startup apps page opens with four tiles: <strong>Startup items on</strong>, <strong>Non-Microsoft items on</strong>, <strong>Missed by Task Manager</strong> and <strong>Running now</strong>. Under them, the filters: All, Apps, Scheduled tasks, Services and Hidden from Task Manager, each with its count. The search box matches the name, the publisher and the command.</p>
+<table>
+<thead><tr><th>Column</th><th>What it shows</th></tr></thead>
+<tbody>
+<tr><td>Name</td><td>The entry's name and its tags</td></tr>
+<tr><td>Publisher</td><td>From the program file's version info</td></tr>
+<tr><td>Status</td><td>The switch: Enabled or Disabled</td></tr>
+<tr><td>Source</td><td>Registry (Run), Startup folder, Store app, Scheduled task, Service, Hidden registry or Winlogon</td></tr>
+<tr><td>Runs for</td><td>This user, All users, System, or User group</td></tr>
+<tr><td>Running</td><td>Yes when its program is running now</td></tr>
+</tbody></table>
+<h3>Tags</h3>
+<ul>
+<li><span class="tag">HIDDEN</span> Task Manager's Startup apps page can't show this item, so you can't turn it off there.</li>
+<li><span class="tag miss">MISSING</span> The program file the entry points to is gone. The entry is left over and does nothing useful.</li>
+<li><strong>Microsoft</strong> items are flagged and hidden by default. Turn off <strong>Hide Microsoft</strong> over the list, or the setting, to see them.</li>
+</ul>
+<h3>Details and actions</h3>
+<p>Double-click a row to open the details pane: publisher, source, when it starts (for example at sign-in, at startup, shortly after startup, or on lock, unlock or connect), who it runs for, the account, the command, the program file and where it is registered. Right-click a row for the same actions: <strong>Disable</strong> or <strong>Enable</strong>, <strong>End task</strong>, <strong>Open file location</strong>, <strong>Open where it's registered</strong> and <strong>Copy command</strong>.</p>
+<p>Open where it's registered takes you to the right tool: Registry Editor at the key, Task Scheduler, Services, the Startup folder, or Windows' Startup apps settings.</p>
+
+<h2 id="switch">Turning items off and on</h2>
+<p>Each item has a switch. What it changes depends on the source; nothing is ever deleted.</p>
+<table>
+<thead><tr><th>Source</th><th>What happens when you turn it off</th></tr></thead>
+<tbody>
+<tr><td>Run keys, Startup folders</td><td>The <code>StartupApproved</code> flag under <code>...\Explorer\StartupApproved</code> is set to off. It is the same flag Task Manager writes, so the two always agree. The entry itself stays.</td></tr>
+<tr><td>Hidden registry values</td><td>The value is moved into an <code>AutorunsDisabled</code> subkey of its key, the layout Sysinternals Autoruns uses. Windows doesn't read that subkey, so the program doesn't start. Turning it on moves the value back.</td></tr>
+<tr><td>Scheduled tasks</td><td>The task is disabled through Task Scheduler, as if you did it there.</td></tr>
+<tr><td>Services</td><td>The start type is set to Manual, so an app that needs the service can still start it. The previous start type, Automatic or Automatic (Delayed), is saved in <code>HKLM\SOFTWARE\KabutoGames\AutoStart Manager\Services</code>.</td></tr>
+<tr><td>Store apps</td><td>The app's startup task is turned off.</td></tr>
+</tbody></table>
+<p>Microsoft and Windows items, and every service, ask for confirmation before they change. An item that Windows manages through a policy or system setting can't be changed and says so.</p>
+
+<h2 id="undo">Undoing a change</h2>
+<p>Turn the item back on. Run keys and Startup folder items get their flag back, hidden values move back into place, scheduled tasks are enabled, Store apps' startup tasks are turned on, and services get the start type they had before, read from the saved backup.</p>
+
+<h2 id="processes">The Processes page</h2>
+<p>Processes lists every running process with its PID, its user, the process that started it, its start time, its publisher and, in the last column, the startup entry or service that brought it. Microsoft processes are hidden the same way as on the startup list. You can search by name, publisher or PID, end a process and open its file location.</p>
+<p>Use it when something you turned off keeps coming back: if the Startup entry column names a service or a scheduled task, turn that one off too.</p>
+
+<h2 id="settings">Settings</h2>
+<ul>
+<li><strong>Language:</strong> System, Türkçe or English. System follows the Windows display language.</li>
+<li><strong>Theme:</strong> System, Light or Dark.</li>
+<li><strong>Hide Microsoft and Windows items:</strong> on by default, so the lists show the programs you installed.</li>
+<li><strong>Restart as administrator</strong>, when the app isn't running as administrator.</li>
+</ul>
+<p>Settings are stored in <code>HKCU\Software\KabutoGames\AutoStart Manager</code>.</p>
+
+<h2 id="uninstall">Uninstalling</h2>
+<p>Remove the installed version from Settings &gt; Apps. The uninstaller removes the app, its shortcuts and the service backup key, <code>HKLM\SOFTWARE\KabutoGames\AutoStart Manager</code>. Items you turned off stay off, because the switches live in Windows itself.</p>
+<p>If you turned services off and want them to start automatically again, turn them back on in AutoStart Manager before you uninstall. Once the backup key is gone, you can still set their start type by hand in Services. The portable exe needs no uninstalling: delete it.</p>
+
+<h2 id="privacy">Privacy</h2>
+<p>AutoStart Manager works fully offline. It has no network access, sends no telemetry and has no account or sign-in. Everything it reads stays on your PC, and the only things it writes are the switches above and its own settings.</p>
+
+<h2 id="faq">FAQ</h2>
+<p class="q">Why isn't this item in Task Manager?</p>
+<p>Task Manager's Startup apps page reads only Run keys, Startup folders and Store apps. Scheduled tasks, services, policy Run keys, RunOnce and Winlogon values start programs too, but it doesn't list them. AutoStart Manager tags those HIDDEN.</p>
+<p class="q">Is it safe to disable Microsoft items?</p>
+<p>Some are needed by Windows or by drivers, which is why they are hidden by default and ask before they change. If you aren't sure what an item does, leave it on. Anything you turn off can be turned back on, since nothing is deleted.</p>
+<p class="q">I turned something off and it came back. Why?</p>
+<p>Many apps have more than one way in: a Run key plus a scheduled task, or a tray app started by its own service. Open the Processes page and look at the Startup entry and Started by columns for that program, then turn off the scheduled task or service as well. Some apps also add their entry back when they update or when you open them.</p>
+<p class="q">Does turning something off here change it in Task Manager?</p>
+<p>For Run keys and Startup folder items, yes: both use the same StartupApproved flag, so each shows the other's change.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="by" href="https://kabutogames.vercel.app/"><img class="wm" src="../wordmark.png" width="307" height="116" alt="KabutoGames"><span>AutoStart Manager<br>by KabutoGames</span></a>
+    <div class="fine"><span>© 2026 KabutoGames · <a href="https://github.com/Ege-BULUT/autostart-manager">Source on GitHub</a> · Built with Rune (MIT)</span><span>Windows is a trademark of Microsoft Corporation. KabutoGames is not affiliated with Microsoft.</span></div>
+  </div>
+</footer>
+
+<script src="../site.js"></script>
+</body>
+</html>

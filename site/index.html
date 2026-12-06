@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AutoStart Manager: everything that starts with Windows, in one place</title>
+<meta name="description" content="AutoStart Manager lists every program that starts with Windows: Run keys, Startup folders, Store apps, scheduled tasks, services and the hidden places Task Manager leaves out. Turn any of them off with a switch, and back on later. A small native app for Windows 10 and 11 by KabutoGames.">
+<link rel="canonical" href="https://kabutogames.vercel.app/tools/autostart-manager/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KabutoGames">
+<meta property="og:url" content="https://kabutogames.vercel.app/tools/autostart-manager/">
+<meta property="og:title" content="AutoStart Manager: everything that starts with Windows, in one place">
+<meta property="og:description" content="AutoStart Manager lists every program that starts with Windows: Run keys, Startup folders, Store apps, scheduled tasks, services and the hidden places Task Manager leaves out. Turn any of them off with a switch, and back on later. A small native app for Windows 10 and 11 by KabutoGames.">
+<meta property="og:image" content="https://kabutogames.vercel.app/tools/autostart-manager/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="AutoStart Manager by KabutoGames">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AutoStart Manager: everything that starts with Windows, in one place">
+<meta name="twitter:description" content="AutoStart Manager lists every program that starts with Windows: Run keys, Startup folders, Store apps, scheduled tasks, services and the hidden places Task Manager leaves out. Turn any of them off with a switch, and back on later. A small native app for Windows 10 and 11 by KabutoGames.">
+<meta name="twitter:image" content="https://kabutogames.vercel.app/tools/autostart-manager/og.png">
+<meta name="theme-color" content="#0e0d0c">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "AutoStart Manager", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10 (1809 or later), Windows 11, 64-bit", "url": "https://kabutogames.vercel.app/tools/autostart-manager/", "downloadUrl": "https://github.com/Ege-BULUT/autostart-manager/releases/latest", "softwareVersion": "1.0.0", "datePublished": "2026-12-06", "image": "https://kabutogames.vercel.app/tools/autostart-manager/og.png", "description": "AutoStart Manager lists every program that starts with Windows: Run keys, Startup folders, Store apps, scheduled tasks, services and the hidden places Task Manager leaves out. Turn any of them off with a switch, and back on later. A small native app for Windows 10 and 11 by KabutoGames.", "publisher": {"@type": "Organization", "name": "KabutoGames", "url": "https://kabutogames.vercel.app/"}, "author": {"@type": "Organization", "name": "KabutoGames", "url": "https://kabutogames.vercel.app/"}}</script>
+<link rel="alternate" hreflang="en" href="https://kabutogames.vercel.app/tools/autostart-manager/">
+<link rel="alternate" hreflang="tr" href="https://kabutogames.vercel.app/tools/autostart-manager/tr/">
+<link rel="alternate" hreflang="x-default" href="https://kabutogames.vercel.app/tools/autostart-manager/">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="site.css">
+<script>try{if(localStorage.getItem("asm-theme")==="light")document.documentElement.dataset.theme="light"}catch(e){}</script>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="kg" href="https://kabutogames.vercel.app/" title="KabutoGames"><img src="wordmark.png" width="307" height="116" alt="KabutoGames"></a>
+    <span class="sep" aria-hidden="true"></span>
+    <a class="brand" href="./" aria-label="AutoStart Manager, home"><img src="icon.png" width="26" height="26" alt=""><span>AutoStart Manager</span></a>
+    <div class="links">
+      <a href="#how" class="opt">How it works</a>
+      <a href="./features/">Features</a>
+      <a href="./docs/">Docs</a>
+      <a href="./changelog/" class="opt">Changelog</a>
+      <a href="./download/">Download</a>
+    </div>
+    <div class="tools">
+      <button class="btn theme" id="theme" type="button" aria-label="Light theme" aria-pressed="false"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+      <a class="btn lang" id="lang" href="tr/" hreflang="tr" lang="tr" aria-label="Türkçe">TR</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <svg class="bg" viewBox="0 0 1440 760" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path class="src" d="M -80 70 C 330 70 420 400 720 400"/><path class="src run" style="animation-delay:-0.00s" d="M -80 70 C 330 70 420 400 720 400"/>
+    <path class="src" d="M -80 190 C 330 190 420 400 720 400"/><path class="src run" style="animation-delay:-0.83s" d="M -80 190 C 330 190 420 400 720 400"/>
+    <path class="src" d="M -80 310 C 330 310 420 400 720 400"/><path class="src run" style="animation-delay:-1.66s" d="M -80 310 C 330 310 420 400 720 400"/>
+    <path class="src" d="M -80 490 C 330 490 420 400 720 400"/><path class="src run" style="animation-delay:-2.49s" d="M -80 490 C 330 490 420 400 720 400"/>
+    <path class="src" d="M -80 610 C 330 610 420 400 720 400"/><path class="src run" style="animation-delay:-3.32s" d="M -80 610 C 330 610 420 400 720 400"/>
+    <path class="src" d="M -80 730 C 330 730 420 400 720 400"/><path class="src run" style="animation-delay:-4.15s" d="M -80 730 C 330 730 420 400 720 400"/>
+    <path class="trunk" d="M 720 400 H 1520"/><path class="trunk run" d="M 720 400 H 1520"/>
+    <circle class="ring" cx="720" cy="400" r="10"><animate attributeName="r" values="10;90" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".9;0" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle class="hub" cx="720" cy="400" r="8"/>
+  </svg>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="mark"><img src="icon.png" width="256" height="256" alt=""><div><b>AutoStart Manager</b><span>1.0.0 · by <a href="https://kabutogames.vercel.app/">KabutoGames</a></span></div></div>
+      <h1>Everything that starts with Windows, <em>in one place.</em></h1>
+      <p class="lead">Plenty of tray apps start at boot without ever showing up in Task Manager's Startup tab, so there is no switch there to turn them off. AutoStart Manager reads every place Windows starts programs from, marks the ones Task Manager can't show, and lets you turn any of them off and back on.</p>
+      <div class="cta">
+        <a class="btn acc" href="download/">Download for Windows</a>
+        <a class="btn" href="#how">How it works</a>
+      </div>
+      <div class="ticker"><span>Windows 10 1809+ · 11 · <b>64-bit</b></span><span>Native Rust &amp; Rune</span><span>Runs without admin</span><span>Nothing is deleted</span></div>
+    </div>
+    <div class="shot"><img class="th-dark" src="img/en/startup-dark.webp" width="1600" height="1000" alt="AutoStart Manager's Startup apps page: summary tiles, filters, and a list of startup items with switches, sources and HIDDEN tags" fetchpriority="high" decoding="async"><img class="th-light" src="img/en/startup-light.webp" width="1600" height="1000" alt="AutoStart Manager's Startup apps page: summary tiles, filters, and a list of startup items with switches, sources and HIDDEN tags" loading="lazy" decoding="async"></div>
+  </div>
+</header>
+
+<svg class="divider" viewBox="0 0 1440 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 54 C 360 54 520 16 720 35 S 1080 16 1440 16"/><path class="run" d="M0 54 C 360 54 520 16 720 35 S 1080 16 1440 16"/><path d="M0 16 C 360 16 520 54 720 35 S 1080 54 1440 54"/><path class="run" style="animation-delay:-2s" d="M0 16 C 360 16 520 54 720 35 S 1080 54 1440 54"/></svg>
+
+<section id="how">
+  <div class="wrap">
+    <span class="caps">How it works</span>
+    <h2>Task Manager reads three places. <em>Windows has more.</em></h2>
+    <p class="sub">Windows starts programs from registry Run keys, Startup folders, Store apps, Task Scheduler, the service list and a handful of older registry values. Task Manager's Startup apps page only reads the first three.</p>
+
+    <div class="stage reveal">
+      <div class="stage-head"><span class="caps">01</span><h3>Six sources, one list</h3><p>Everything Task Manager lists is here too, next to everything it leaves out.</p></div>
+        <div class="scroll"><svg viewBox="0 0 1100 400" role="img" aria-label="Six startup sources: Task Manager's Startup apps page reads three of them, AutoStart Manager reads all six">
+        <path id="w0" class="wire" d="M 350 43 C 560 43 520 286 730 286"/>
+        <path class="wire hot" style="animation-delay:-0.0s" d="M 350 43 C 560 43 520 286 730 286"/>
+        <path class="wire" d="M 350 43 C 560 43 520 88 730 88"/>
+        <path id="w1" class="wire" d="M 350 105 C 560 105 520 286 730 286"/>
+        <path class="wire hot" style="animation-delay:-0.2s" d="M 350 105 C 560 105 520 286 730 286"/>
+        <path class="wire" d="M 350 105 C 560 105 520 88 730 88"/>
+        <path id="w2" class="wire" d="M 350 167 C 560 167 520 286 730 286"/>
+        <path class="wire hot" style="animation-delay:-0.4s" d="M 350 167 C 560 167 520 286 730 286"/>
+        <path class="wire" d="M 350 167 C 560 167 520 88 730 88"/>
+        <path id="w3" class="wire" d="M 350 229 C 560 229 520 286 730 286"/>
+        <path class="wire hot" style="animation-delay:-0.6s" d="M 350 229 C 560 229 520 286 730 286"/>
+        <path id="w4" class="wire" d="M 350 291 C 560 291 520 286 730 286"/>
+        <path class="wire hot" style="animation-delay:-0.8s" d="M 350 291 C 560 291 520 286 730 286"/>
+        <path id="w5" class="wire" d="M 350 353 C 560 353 520 286 730 286"/>
+        <path class="wire hot" style="animation-delay:-1.0s" d="M 350 353 C 560 353 520 286 730 286"/>
+        <g class="node" transform="translate(20 18)"><rect class="box" width="330" height="50" rx="12"/><text class="t" x="18" y="22">Registry Run keys</text><text class="s" x="18" y="40">this user · all users · 32-bit</text></g>
+        <g class="node" transform="translate(20 80)"><rect class="box" width="330" height="50" rx="12"/><text class="t" x="18" y="22">Startup folders</text><text class="s" x="18" y="40">yours and the all-users folder</text></g>
+        <g class="node" transform="translate(20 142)"><rect class="box" width="330" height="50" rx="12"/><text class="t" x="18" y="22">Microsoft Store apps</text><text class="s" x="18" y="40">their startup tasks</text></g>
+        <g class="node" transform="translate(20 204)"><rect class="box" width="330" height="50" rx="12"/><text class="t" x="18" y="22">Scheduled tasks</text><text class="s" x="18" y="40">at sign-in, at startup, on session change</text></g>
+        <g class="node" transform="translate(20 266)"><rect class="box" width="330" height="50" rx="12"/><text class="t" x="18" y="22">Auto-start services</text><text class="s" x="18" y="40">set to start with Windows</text></g>
+        <g class="node" transform="translate(20 328)"><rect class="box" width="330" height="50" rx="12"/><text class="t" x="18" y="22">Hidden locations</text><text class="s" x="18" y="40">policy Run · RunOnce · Winlogon</text></g>
+        <g class="node tm" transform="translate(730 30)"><rect class="box" width="350" height="116" rx="16"/><text class="t" x="20" y="36">Task Manager › Startup apps</text><text class="s" x="20" y="64">Run keys · Startup folders · Store apps</text><text class="x" x="20" y="90">no tasks, services or hidden values</text></g>
+        <g class="node app" transform="translate(730 200)"><rect class="box" width="350" height="176" rx="18"/><image href="icon.png" x="20" y="18" width="48" height="48"/><text class="t" x="82" y="40">AutoStart Manager</text><text class="s" x="82" y="60">all six sources, one list</text><g class="chip" transform="translate(20 92)"><rect width="61" height="22" rx="5"/><text x="8" y="15">HIDDEN</text></g><g class="chip miss" transform="translate(89 92)"><rect width="69" height="22" rx="5"/><text x="8" y="15">MISSING</text></g><g class="chip ms" transform="translate(166 92)"><rect width="84" height="22" rx="5"/><text x="8" y="15">MICROSOFT</text></g><text class="s" x="20" y="148">switch any of them off, and back on</text></g>
+        <circle class="pkt" r="5"><animateMotion dur="3s" begin="0.0s" repeatCount="indefinite"><mpath href="#w0"/></animateMotion></circle>
+        <circle class="pkt" r="5"><animateMotion dur="3s" begin="0.5s" repeatCount="indefinite"><mpath href="#w1"/></animateMotion></circle>
+        <circle class="pkt" r="5"><animateMotion dur="3s" begin="1.0s" repeatCount="indefinite"><mpath href="#w2"/></animateMotion></circle>
+        <circle class="pkt" r="5"><animateMotion dur="3s" begin="1.5s" repeatCount="indefinite"><mpath href="#w3"/></animateMotion></circle>
+        <circle class="pkt" r="5"><animateMotion dur="3s" begin="2.0s" repeatCount="indefinite"><mpath href="#w4"/></animateMotion></circle>
+        <circle class="pkt" r="5"><animateMotion dur="3s" begin="2.5s" repeatCount="indefinite"><mpath href="#w5"/></animateMotion></circle>
+        </svg></div>
+    </div>
+
+    <div class="stage reveal">
+      <div class="stage-head"><span class="caps">02</span><h3>From a long list to a short one</h3></div>
+        <div class="steps">
+        <div class="rail" aria-hidden="true"><svg viewBox="0 0 1000 30" preserveAspectRatio="none"><path d="M0 15 C 100 0 150 30 250 15 S 400 0 500 15 S 650 30 750 15 S 900 0 1000 15" fill="none" stroke="var(--edge)" stroke-width="2"/><circle r="6" fill="var(--acc)"><animateMotion dur="10s" repeatCount="indefinite" path="M0 15 C 100 0 150 30 250 15 S 400 0 500 15 S 650 30 750 15 S 900 0 1000 15"/></circle></svg></div>
+        <div class="step"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div><span class="n">01</span><h4>Look</h4><p>Open it. The list fills from every source, with Microsoft items hidden until you ask for them.</p></div>
+        <div class="step"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></div><span class="n">02</span><h4>Read</h4><p>Each row shows the publisher, the source, who it runs for and whether it is running now.</p></div>
+        <div class="step"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="4"/><circle cx="16" cy="12" r="2"/></svg></div><span class="n">03</span><h4>Switch</h4><p>Flip the switch to turn an item off. Microsoft items and services ask first.</p></div>
+        <div class="step"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4v6h6M20 20v-6h-6"/><path d="M5 10a7 7 0 0 1 12-3l3 3M19 14a7 7 0 0 1-12 3l-3-3"/></svg></div><span class="n">04</span><h4>Trace</h4><p>If something keeps coming back, the Processes page shows which entry or service started it.</p></div>
+        <div class="step"><div class="ic"><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg></div><span class="n">05</span><h4>Undo</h4><p>Flip it back on. Nothing was deleted, so it returns as it was.</p></div>
+        </div>
+    </div>
+
+    <div class="stage reveal">
+      <div class="stage-head"><span class="caps">03</span><h3>What the switch changes</h3><p>Each source is turned off the way Windows itself does it.</p></div>
+      <div class="land anim"><table>
+        <thead><tr><th>Source</th><th>Turning it off</th><th>Turning it on</th></tr></thead>
+        <tbody>
+        <tr><td>Run keys, Startup folders</td><td>Sets Windows' own <code>StartupApproved</code> flag, the same one Task Manager writes, so both show the same state</td><td>Sets the flag back</td></tr>
+        <tr><td>Hidden registry values</td><td>Moves the value into an <code>AutorunsDisabled</code> subkey, the layout Sysinternals Autoruns uses</td><td>Moves it back</td></tr>
+        <tr><td>Scheduled tasks</td><td>Disables the task through Task Scheduler</td><td>Enables it again</td></tr>
+        <tr><td>Services</td><td>Sets the start type to Manual, so apps that need the service can still start it, and remembers whether it was Automatic or Automatic (Delayed)</td><td>Restores the remembered start type</td></tr>
+        <tr><td>Store apps</td><td>Turns off the app's startup task</td><td>Turns it back on</td></tr>
+        </tbody></table></div>
+      <p class="note">Nothing is deleted. Microsoft and Windows items, and every service, ask for confirmation before they change.</p>
+    </div>
+    <a class="more" href="docs/">Read the docs →</a>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <span class="caps">Features</span>
+    <h2>One row per startup entry, <em>with all of its details</em></h2>
+    <p class="sub">Every row has a switch, a right-click menu and a details pane. Search by name, publisher or command, or filter by kind.</p>
+    <div class="grid">
+      <div class="card reveal"><span class="k">EVERY SOURCE</span><h3>From Run keys to services</h3><p>Run keys for you, for all users and for 32-bit apps, Startup folders, Store apps, scheduled tasks, auto-start services and the hidden locations.</p></div>
+      <div class="card reveal"><span class="k">HIDDEN</span><h3>Marked when Task Manager can't see it</h3><p>A HIDDEN tag sits on every item Task Manager can't show, and one filter lists only those. A MISSING tag marks entries whose program file is gone.</p></div>
+      <div class="card reveal"><span class="k">IN STEP</span><h3>The same flag as Task Manager</h3><p>Run keys and Startup folder items are switched with Windows' StartupApproved flag, so Task Manager shows the change too.</p></div>
+      <div class="card reveal"><span class="k">REVERSIBLE</span><h3>Nothing is deleted</h3><p>Hidden values move to a subkey, services go to Manual with their old start type remembered. Turning an item on puts it back.</p></div>
+      <div class="card reveal"><span class="k">WHY</span><h3>Find what brings it back</h3><p>The Processes page lists every running process with the process that started it and the startup entry or service behind it.</p></div>
+      <div class="card reveal"><span class="k">NO ADMIN</span><h3>Opens without admin rights</h3><p>See everything and change your own items as a normal user. For services, all-users keys and system tasks, restart it as administrator.</p></div>
+    </div>
+    <a class="more" href="features/">All features →</a>
+  </div>
+</section>
+
+<section id="screens">
+  <div class="wrap">
+    <span class="caps">The app</span>
+    <h2>Looks like Task Manager, <em>sees more</em></h2>
+    <p class="sub">The window follows the Windows 11 Task Manager look, in dark and light. The screenshots below follow this page's theme and use demo data.</p>
+    <div class="gallery">
+      <figure class="reveal"><img class="th-dark" src="img/en/hidden-dark.webp" width="1600" height="1000" alt="The Hidden from Task Manager filter" loading="lazy" decoding="async"><img class="th-light" src="img/en/hidden-light.webp" width="1600" height="1000" alt="The Hidden from Task Manager filter" loading="lazy" decoding="async"><figcaption>Hidden from Task Manager: only what the Startup apps page can't show</figcaption></figure>
+      <figure class="reveal"><img class="th-dark" src="img/en/details-dark.webp" width="1600" height="1000" alt="The details pane for one startup item" loading="lazy" decoding="async"><img class="th-light" src="img/en/details-light.webp" width="1600" height="1000" alt="The details pane for one startup item" loading="lazy" decoding="async"><figcaption>Double-click a row for its details and actions</figcaption></figure>
+      <figure class="reveal"><img class="th-dark" src="img/en/processes-dark.webp" width="1600" height="1000" alt="The Processes page" loading="lazy" decoding="async"><img class="th-light" src="img/en/processes-light.webp" width="1600" height="1000" alt="The Processes page" loading="lazy" decoding="async"><figcaption>Processes: who started each one, and which entry brought it</figcaption></figure>
+      <figure class="reveal"><img class="th-dark" src="img/en/settings-dark.webp" width="1600" height="1000" alt="The Settings dialog" loading="lazy" decoding="async"><img class="th-light" src="img/en/settings-light.webp" width="1600" height="1000" alt="The Settings dialog" loading="lazy" decoding="async"><figcaption>Settings: language, theme and Microsoft items</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="safe">
+  <div class="wrap">
+    <span class="caps">Safe by default</span>
+    <h2>What it does, <em>and what it won't</em></h2>
+    <p class="sub">It changes the switch Windows already has for each kind of entry, and leaves the entry itself where it is.</p>
+    <div class="cols">
+      <div class="box yes reveal">
+        <h3>What you can do</h3>
+        <ul>
+          <li><strong>Turn items off and on</strong> with a switch, from the list or the details pane.</li>
+          <li><strong>End a running task</strong> and open its file location.</li>
+          <li><strong>Open where it's registered:</strong> Registry Editor at the key, Task Scheduler, Services, the Startup folder or the Startup apps settings page.</li>
+          <li><strong>Copy the command</strong> an item runs.</li>
+          <li><strong>Filter</strong> by All, Apps, Scheduled tasks, Services and Hidden from Task Manager, and search by name, publisher or command.</li>
+        </ul>
+      </div>
+      <div class="box no reveal">
+        <h3>What it won't do</h3>
+        <ul>
+          <li><strong>Delete anything:</strong> entries and program files stay where they are.</li>
+          <li><strong>Change a Microsoft or Windows item, or a service, without asking.</strong> Microsoft items are hidden by default.</li>
+          <li><strong>Disable a service outright:</strong> it goes to Manual, so an app that needs it can still start it.</li>
+          <li><strong>Go online:</strong> it has no network access and sends no telemetry.</li>
+          <li><strong>Ask for admin rights at launch:</strong> only when you choose Restart as administrator.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="writes">
+  <div class="wrap split">
+    <div>
+      <span class="caps">On your PC</span>
+      <h2>Everything it writes, and where.</h2>
+      <pre class="tree"><span class="r">HKCU\Software\KabutoGames\AutoStart Manager</span>
+    <span class="c"># language, theme, hide Microsoft items</span>
+<span class="r">HKLM\SOFTWARE\KabutoGames\AutoStart Manager\</span>
+└── Services\   <span class="c"># start type of each service you turned off</span>
+...\Explorer\StartupApproved\
+├── Run\        <span class="c"># the on/off flag Task Manager uses too</span>
+└── StartupFolder\
+&lt;hidden Run key&gt;\AutorunsDisabled\
+                <span class="c"># hidden values while they are off</span></pre>
+    </div>
+    <div class="box reveal" style="margin-top:58px">
+      <h3>Never leaves your PC</h3>
+      <ul>
+        <li>It works fully offline, with no network access at all</li>
+        <li>No telemetry, no account, no sign-in</li>
+        <li>One small exe, no runtime to install</li>
+        <li>Settings stay in your own registry</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="toolkit">
+  <div class="wrap">
+    <span class="caps">KabutoGames toolkit</span>
+    <h2>The first of a few tools <em>for a lean gaming PC</em></h2>
+    <p class="sub">AutoStart Manager is out now. The other three are planned and not released yet.</p>
+      <div class="fam">
+      <a class="fm here" href="./"><svg viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path class="fb" d="M0 44 C 60 44 80 14 120 14 S 180 30 210 30 S 260 20 300 20"/><path class="fr" d="M0 44 C 60 44 80 14 120 14 S 180 30 210 30 S 260 20 300 20"/></svg><span class="fk">Out now</span><b>AutoStart Manager</b><span class="fl">Everything that starts with Windows, in one place.</span><span class="fh">you are here</span></a>
+      <div class="fm soon"><svg viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path class="fb" d="M0 40 H 70 L 90 18 H 130 L 150 40 H 300"/><path class="fr" d="M0 40 H 70 L 90 18 H 130 L 150 40 H 300"/></svg><span class="fk">Planned</span><b>Clean</b><span class="fl">A one-click junk cleaner. Recommended items are preselected and you can review everything.</span></div>
+      <div class="fm soon"><svg viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path class="fb" d="M0 46 H 40 V 26 H 90 V 36 H 140 V 14 H 200 V 30 H 300"/><path class="fr" d="M0 46 H 40 V 26 H 90 V 36 H 140 V 14 H 200 V 30 H 300"/></svg><span class="fk">Planned</span><b>Disk map</b><span class="fl">A fast treemap of your drives, with drill-down, reveal and delete.</span></div>
+      <div class="fm soon"><svg viewBox="0 0 300 60" preserveAspectRatio="none" aria-hidden="true"><path class="fb" d="M0 30 C 30 30 40 12 60 12 S 90 46 120 46 S 150 22 180 22 S 220 38 300 38"/><path class="fr" d="M0 30 C 30 30 40 12 60 12 S 90 46 120 46 S 150 22 180 22 S 220 38 300 38"/></svg><span class="fk">Planned</span><b>RAM manager</b><span class="fl">Close RAM- and CPU-heavy background apps, and turn off whatever keeps relaunching them.</span></div>
+      </div>
+  </div>
+</section>
+
+<section id="download">
+  <div class="wrap">
+    <span class="caps">Download</span>
+    <h2>Get <em>AutoStart Manager</em>.</h2>
+    <div class="dl">
+      <a class="os main" href="https://github.com/Ege-BULUT/autostart-manager/releases/latest/download/AutoStartManager-Setup.exe"><b>Installer</b><span>Windows 10 1809+ / 11 · 64-bit</span><i>AutoStartManager-Setup.exe ↓</i></a>
+      <a class="os" href="https://github.com/Ege-BULUT/autostart-manager/releases/latest/download/AutoStartManager-portable.exe"><b>Portable</b><span>one exe, nothing to install</span><i>AutoStartManager-portable.exe ↓</i></a>
+      <a class="os" href="https://github.com/Ege-BULUT/autostart-manager/releases"><b>All releases</b><span>on GitHub</span><i>Releases page →</i></a>
+    </div>
+    <p class="note">The installer is in Turkish and English. It installs to <code>Program Files\KabutoGames\AutoStart Manager</code>, adds a Start menu shortcut and, if you want, a desktop one, and can be removed from Settings &gt; Apps.</p>
+    <p class="note">The exe isn't code-signed yet, so Windows SmartScreen may show <b>Windows protected your PC</b>. Click <b>More info</b>, then <b>Run anyway</b>.</p>
+    <a class="more" href="download/">Download page →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="by" href="https://kabutogames.vercel.app/"><img class="wm" src="wordmark.png" width="307" height="116" alt="KabutoGames"><span>AutoStart Manager<br>by KabutoGames</span></a>
+    <div class="fine"><span>© 2026 KabutoGames · <a href="https://github.com/Ege-BULUT/autostart-manager">Source on GitHub</a> · Built with Rune (MIT)</span><span>Windows is a trademark of Microsoft Corporation. KabutoGames is not affiliated with Microsoft.</span></div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+</body>
+</html>
